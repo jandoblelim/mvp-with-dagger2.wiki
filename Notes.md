@@ -1,0 +1,1 @@
+I actually have another repository for mvp dagger before this one, but I decided to make a newer one with a more modular approach to MVP while using Dagger2.
